@@ -1,5 +1,5 @@
 /***********************************************
-> deleteHeader by Thanh Lê (@thanhlh05)
+> deleteHeader by Hiển Nguyễn (@anhbestmeroi)
 ***********************************************/
 
 const version = 'V2.0.0';
